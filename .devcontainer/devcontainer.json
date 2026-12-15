@@ -1,0 +1,8 @@
+{
+  "name": "Photo Sharing",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "forwardPorts": [8081],
+  "portsAttributes": {
+    "8081": { "label": "Photo Sharing", "onAutoForward": "notify" }
+  }
+}

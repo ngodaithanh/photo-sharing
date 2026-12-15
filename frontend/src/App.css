@@ -1,0 +1,32 @@
+body { background: #f5f7f9; color: #182435; }
+.toolbar { display: flex; align-items: center; gap: .85rem; flex-wrap: wrap; background: #16304b; color: white; padding: .8rem 1.35rem; }
+.toolbar h1 { font-size: 1.25rem; margin: 0 auto 0 0; }
+.toolbar p { flex-basis: 100%; margin: 0; }
+.layout { display: grid; grid-template-columns: minmax(14rem, 22rem) minmax(0, 1fr); gap: 1rem; }
+aside, main { padding: 1rem 1.35rem; min-width: 0; }
+aside { background: white; }
+h2 { margin-top: 0; }
+a { color: #174d83; }
+.people, .history, .photo-comments { list-style: none; padding: 0; }
+.people li { display: flex; align-items: center; gap: .5rem; padding: .65rem 0; border-bottom: 1px solid #dce3eb; }
+.person { flex: 1; }
+.bubble { display: inline-flex; align-items: center; justify-content: center; min-width: 1.55rem; min-height: 1.55rem; border-radius: 3rem; padding: 0 .18rem; color: white; text-decoration: none; }
+.photos { background: #176443; }
+.comments { background: #a82732; }
+.photo-card { background: white; padding: 1rem; border-radius: .65rem; margin: 1rem 0; overflow-wrap: anywhere; }
+.photo-card.selected { outline: 2px solid #376da1; }
+.photo { display: block; width: auto; max-width: 100%; max-height: 60vh; object-fit: contain; }
+.photo-comments li { border-bottom: 1px solid #e1e6ed; margin: .7rem 0; }
+.photo-comments li time { margin-left: .65rem; font-size: .85rem; }
+.photo-comments p { white-space: pre-wrap; }
+.history a { display: flex; align-items: center; gap: 1rem; margin: 1rem 0; overflow-wrap: anywhere; }
+.history img { width: 6rem; height: 4.5rem; object-fit: cover; border-radius: .35rem; }
+.auth-forms { max-width: 50rem; margin: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+.auth-forms form { background: white; padding: 1rem; border-radius: .65rem; }
+form label { display: block; margin-bottom: .65rem; }
+form input, form textarea { display: block; box-sizing: border-box; width: 100%; font: inherit; padding: .45rem; margin: .25rem 0 .65rem; border: 1px solid #8192a4; border-radius: .25rem; }
+button { cursor: pointer; font: inherit; padding: .4rem .75rem; border: 1px solid #8192a4; border-radius: .35rem; background: #fff; color: #182435; }
+button:disabled { cursor: default; opacity: .65; }
+dt { font-weight: 600; }
+dd { margin: .25rem 0 1rem; }
+@media (max-width: 650px) { .layout, .auth-forms { grid-template-columns: 1fr; } }
